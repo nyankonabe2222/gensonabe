@@ -1,0 +1,67 @@
+#SYOKIKA{
+  position: relative;
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #000;
+}
+/* 初期化ボタン */
+#BTN_SYOKIKA {
+  position: absolute;
+	background-color: red;
+  top: 400px;
+  left: 180px;
+  z-index: 5;
+  padding: 8px 14px;
+  font-size: 18px;
+}
+
+/* オーバーレイ */
+#CONFIRM_RESET {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+}
+
+#CONFIRM_RESET.hidden {
+  display: none;
+}
+
+/* 警告ボックス */
+.confirm-box {
+  background: #111;
+  color: #fff;
+  padding: 20px 24px;
+  border-radius: 14px;
+  text-align: center;
+  width: 260px;
+}
+
+.confirm-box p {
+  font-size: 16px;
+  margin-bottom: 14px;
+}
+
+/* ボタン */
+#BTN_RESET_OK {
+  background: #e03131;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-right: 8px;
+}
+
+#BTN_RESET_CANCEL {
+  background: #495057;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
